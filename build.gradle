@@ -78,6 +78,8 @@ dependencies {
     compileOnly fileTree(dir: 'libs', include: ['zombieawareness-*.jar'])
     // Thirst Was Taken (ThirstWasTaken-1.21.1-2.1.5.jar) — расы без жажды
     compileOnly fileTree(dir: 'libs', include: ['ThirstWasTaken-*.jar'])
+    // Lost Cities (lostcities-1.21-8.4.9.jar) — кэш фактора города
+    compileOnly fileTree(dir: 'libs', include: ['lostcities-*.jar'])
 }
 
 // Указываем NeoForge что у нас есть Mixin конфиг
